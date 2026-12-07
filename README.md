@@ -74,7 +74,17 @@ curl http://localhost:3007/api/robotogo/mouse/position
 
 ## API Endpoints
 
-Все endpoints находятся под префиксом `/api/robotogo`
+Все endpoints находятся под префиксом `/api/robotogo`.
+
+Базовый адрес: `http://<host>:<PORT>/api/robotogo`, где:
+- `<host>` — машина, на которой запущен сервис (`localhost`, если запрос идёт с той же машины, иначе её IP);
+- `<PORT>` — значение переменной окружения `PORT` (по умолчанию `3007`).
+
+Например, с настройками по умолчанию полный адрес `fill-and-click`:
+
+```
+POST http://localhost:3007/api/robotogo/fill-and-click
+```
 
 ### GET /api/robotogo/mouse/position
 
